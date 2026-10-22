@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+  
+<title>Cycle Préparatoire</title>
+ <link  rel="stylesheet" href="stylee.css">
+ 
+</head>
+<body>
+
+<header>
+<div class="logo">
+<h1>ECAM-EPMI</h1>
+</div>
+
+<nav>
+<ul class="menu">
+<li >
+<li class="dropdown">
+<a href="#">Cours ▼</a>
+<ul class="submenu">
+<li><a href="informatique.html">Informatique</a></li>
+<li><a href="physique.html">Physique</a></li>
+</ul>
+</li>
+
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</nav>
+</header>
+<!--debut-->
+<div class="slideshow-container">
+      <div class="mySlides fade">
+        <div class="numbertext">1 / 3</div>
+        <img src= "J:\Projet\IMAGE\images.png"style="width: 100%;" />
+        
+      </div>
+      <div class="mySlides fade">
+        <div class="numbertext">2 / 3</div>
+        <img src= "J:\Projet\IMAGE\accueil-int-03-1024x768.jpg"style="width: 100%;" />
+    
+      </div>
+      <div class="mySlides fade">
+        <div class="numbertext">3 / 3</div>
+        <img src="J:\Projet\IMAGE\images (1).jpg" style="width: 100%;" />
+        
+      </div>
+       
+      <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+      <a class="next" onclick="plusSlides(1)">&#10095;</a>
+    </div>
+    <br />
+    <div style="text-align: center;">
+      <span class="dot" onclick="currentSlide(1)"></span>
+      <span class="dot" onclick="currentSlide(2)"></span>
+      <span class="dot" onclick="currentSlide(3)"></span>
+    </div>
+    <script>
+      var slideIndex = 1;
+      showSlides(slideIndex);
+
+      function plusSlides(n) {
+        showSlides((slideIndex += n));
+      }
+
+      function currentSlide(n) {
+        showSlides((slideIndex = n));
+      }
+
+      function showSlides(n) {
+        var i;
+        var slides = document.getElementsByClassName("mySlides");
+        var dots = document.getElementsByClassName("dot");
+        if (n > slides.length) {
+          slideIndex = 1;
+        }
+        if (n < 1) {
+          slideIndex = slides.length;
+        }
+        for (i = 0; i < slides.length; i++) {
+          slides[i].style.display = "none";
+        }
+        for (i = 0; i < dots.length; i++) {
+          dots[i].className = dots[i].className.replace(" active", "");
+        }
+        slides[slideIndex - 1].style.display = "block";
+        dots[slideIndex - 1].className += " active";
+      }
+    </script>
+<!--fin-->
+<section class="content">
+
+<h2>Bienvenue en 1AP</h2>
+<p> Le cycle préparatoire intégré a pour objectif d’introduire les concepts fondamentaux, les techniques et méthodes de travail nécessaires à la poursuite des études en cycle ingénieur. Il favorise le travail en équipe et la formation par projet.
+    Découvrez les bases scientifiques essentielles avec des cours et travaux de physique et informatique .</p>
+</div>
+
+
+
+<div class="navigation">
+<label for="s1"></label>
+<label for="s2"></label>
+<label for="s3"></label>
+</div>
+</section>
+
+<section class="content">
+    
+<h2>Présentation de l'école</h2>
+<p>
+Reconnue par l’Etat, détentrice du label EESPIG, membre de la Conférence des Grandes Ecoles et habilitée par la CTI à délivrer le diplôme d’Ingénieur depuis 1996, ECAM-EPMI a bâti son projet pédagogique en lien direct avec le monde de l’entreprise. A ce jour, l’école d’ingénieurs a diplômé 25 promotions et placé 3000 ingénieurs dans des grandes entreprises ou dans des PME, en France et partout dans le monde.
+
+ECAM-EPMI est réputée pour former des ingénieur.e.s « tous terrains » en phase avec les réalités du monde industriel. Elle démontre d’année en année la parfaite adéquation de ses formations avec les besoins du marché et garantit à ses élèves un taux d’employabilité exceptionnel.
+Les dates clés</p></section>
+<section class="content">
+<h2> PLAQUETTE DE L'ECOLE </h2>
+ <p>
+1992	
+Création de ECAM-EPMI (sous le nom de EPMI)</br>
+
+ </br>1996   	
+Habilitation CTI</br>
+
+ </br>1997	
+Créations des filières « Mécatronique et Productique » et « Ingénierie et Conception des Systèmes Electriques »</br>
+
+ </br>2001	
+2ème habilitation CTI</br>
+
+ </br>2002	
+Création des filières « Gouvernance des Réseaux » (devenue aujourd’hui « Réseaux et Systèmes intelligents ») et « Management des Systèmes d’information et Ingénierie Financière »</br>
+
+ </br>2006	
+• Signature du partenariat avec l’Université de Cergy Pontoise
+• Adhésion au Groupe ECAM</br>
+
+ </br>2007	
+• Création de la filière « Logistique et Achats Industriels »
+• Adhésion à la FESIC
+• 3ème habilitation CTI</br>
+
+ </br>2009	
+Adhésion à la Conférence des Grandes Ecoles (CGE)</br>
+
+ </br>2010	
+Ouverture de la filière d’Ingénieur Spécialisé par l’apprentissage</br>
+
+ </br>2011	
+Ouverture du Mastère spécialisé « Vidéo-protection et Télégestion »</br>
+
+ </br>2012	Adhésion au PRES UPGO (devenu aujourd’hui CY Alliance)</br>
+</br> 2013	
+• 4ème habilitation CTI
+• Création de la filière « Energétique et Ville du futur »</br>
+
+ </br>2014	
+EPMI devient ECAM-EPMI</br>
+
+ </br>2015	
+Obtention du label EESPIG (Établissement d’Enseignement Supérieur Privé d’Intérêt Général)</br>
+
+ </br>2016	
+Création de la prépa accélérée « Prépa-Mi »</br>
+
+ </br>2018	
+• Ouverture de Transene Creative Lab, aux Mureaux
+• Création d’un établissement ECAM-EPMI à Grasse (06)</br>
+
+ </br>2019	
+5ème habilitation successive délivrée par la CTI (voir les données certifiées).</br>
+
+</br> 2020	
+Ouverture d’une filière d’Ingénieur Spécialisé par l’apprentissage à Grasse (06)</br>
+
+</br>2021 Ouverture d’une nouvelle formation « Convergence Énergie et Data » par l’Apprentissage en 2e et 3e années du Cycle d’Ingénieur</br>
+</br>2024 Ouverture d’un Cycle Préparatoire Intégré sur le nouveau Campus de Cachan (94).</br>
+</p>
+</section>
+
+<footer>
+<p> 2026 - Projet Web 1AP</p>
+
+</footer>
+<img src="J:\Projet\IMAGE\téléchargement.png" alt="description">
+<p>Nous contacter</br>
+13 Boulevard de l'Hautil, Cergy Pontoise 95092</br>
+13 Boulevard de l'Hautil</br>
+95092 CERGY PONTOISE Cedex</br>
+contact@ecam-epmi.fr</br>
+
+Tel : 01 30 75 60 40</br>
+Fax : 01 30 75 60 41</br>
+
+Nous retrouver</p>
+<img src="J:\Projet\IMAGE\facebook.png" alt="description">
+<img src= "J:\Projet\IMAGE\ig.jpg"alt="description">
+<img src="J:\Projet\IMAGE\x.png" alt="description">
+</body>
+</html>
